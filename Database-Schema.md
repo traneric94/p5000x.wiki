@@ -1,31 +1,45 @@
-#### `USERS`
+#### `users`
 
 | Name            | Data Type  | Details                   |
 |:---------------:|:----------:|:-------------------------:|
-| id              | integer    | not null, primary key     | 
-| username        | string     | not null, indexed, unique |
-| email           | string     | not null, indexed, unique |
-| profile_pic_url | string     |                           |
-| password_digest | string     | not null                  |
-| session_token   | string     | not null, indexed, unique |
-| created_at      | datetime   | not null                  |
-| updated_at      | datetime   | not null                  |
+| `id`              | integer    | not null, primary key     | 
+| `username`        | string     | not null, indexed, unique |
+| `email`           | string     | not null, indexed, unique |
+| `profile_pic_url` | string     |                           |
+| `password_digest` | string     | not null                  |
+| `session_token`   | string     | not null, indexed, unique |
+| `created_at`      | datetime   | not null                  |
+| `updated_at`      | datetime   | not null                  |
 
 + index on `username, unique: true`
 + index on `session_token, unique: true`
 
-#### `PHOTOS`
+#### `photos`
 
-| Name           | Data Type  | Details|
-|:--------------:|:----------:|:-----------------------:|
-|id              |integer     |not null, primary key    |
-|author_id       |integer     |not null                 |
-|description     |text        |                         |
-|image_url       |string      |not null                 |
+| Name            | Data Type   | Details                        |
+|:---------------:|:-----------:|:------------------------------:|
+| `id`              | integer     | not null, primary key          |
+| `title`           | string      |                                |
+| `author_id`       | integer     | not null, indexed, foreign key |
+| `description`     | text        |                                |
+| `image_url`       | string      | not null                       |
+| `created_at`      | datetime    | not null                       |
+| `updated_at`      | datetime    | not null                       |
 
-#### `FOLLOWERS`
++ `author_id` references `users`
++ index on `author_id`
 
-| Name           | Data Type  | Details|
-|:--------------:|:----------:|:-----------------------:|
-|user_id         |integer     | not null, indexed       |
-|follower_id     |integer     | not null, indexed       |
+#### `likes`
+
+| Name           | Data Type  | Details                  |
+|:--------------:|:------------:|:----------------------:|
+| `id`             | integer     | not null, primary key   |
+| `user_id`        | integer     | not null, indexed       |
+| `photo_id`       | integer     | not null, indexed       |
+| `created_at`     | datetime    | not null                |
+| `updated_at`     | datetime    | not null                |
+
++ `user_id` references `users`
++ `photo_id` references `photos`
++ index on `[:photo_id, user_id], unique: true`
++ index on `:user_id, unique true`
