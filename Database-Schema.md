@@ -1,10 +1,10 @@
 #### `users`
 
-| Name            | Data Type  | Details                   |
-|:---------------:|:----------:|:-------------------------:|
+| Name              | Data Type  | Details                   |
+|:-----------------:|:----------:|:-------------------------:|
 | `id`              | integer    | not null, primary key     | 
 | `username`        | string     | not null, indexed, unique |
-| `email`           | string     | not null, indexed, unique |
+| `email`           | string     | not null, unique          |
 | `profile_pic_url` | string     |                           |
 | `password_digest` | string     | not null                  |
 | `session_token`   | string     | not null, indexed, unique |
