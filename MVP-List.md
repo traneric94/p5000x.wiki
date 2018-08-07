@@ -11,13 +11,14 @@
 - Logged-in users can follow photos
 - Users can see a list of their followed photos
 
-
-### 4. Dashboard and Profile (1 Day)
-- Users can see other profiles
-- Users can edit their own profile
+### 4. Dashboard (2 Days)
 - Users have a dashboard of photos (Home Feed)
 
-### 5. Search (1 Day)
+### 5. Profile (2 Days)
+- Users can see other profiles
+- Users can edit their own profile
+
+### 5. Search (BONUS)
   - Users can search for photos
   - Users can search for other users
 
