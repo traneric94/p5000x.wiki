@@ -8,7 +8,7 @@
 |password_digest | string     |not null                 |
 |session_token   | string     |not null, indexed, unique|
 
-#### PHOTOS
+#### `PHOTOS`
 
 | Name           | Data Type  | Details|
 |:--------------:|:----------:|:-----------------------:|
@@ -17,7 +17,7 @@
 |description     |text        |                         |
 |image_url       |string      |not null                 |
 
-#### FOLLOWERS
+#### `FOLLOWERS`
 
 | Name           | Data Type  | Details|
 |:--------------:|:----------:|:-----------------------:|
