@@ -1,3 +1,5 @@
+p5000x, a 500px clone, is an image hosting site allowing users to share photos.
+
 ### 0. Hosting on Heroku (Day 1)
 
 ### 1. User Auth (2 Days)
