@@ -18,8 +18,8 @@
 - Users can see other profiles
 - Users can edit their own profile
 
-### 5. Search (BONUS)
+### 6. Search (1 Day)
   - Users can search for photos
   - Users can search for other users
 
-### 6. Production README
+### 7. Production README
