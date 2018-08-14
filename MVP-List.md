@@ -20,8 +20,4 @@ p5000x, a 500px clone, is an image hosting site allowing users to share photos.
 - Users can see other profiles
 - Users can edit their own profile
 
-### 6. Search (1 Day)
-  - Users can search for photos
-  - Users can search for other users
-
 ### 7. Production README
