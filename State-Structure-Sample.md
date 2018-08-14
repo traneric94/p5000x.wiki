@@ -53,7 +53,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    photoForm: ["Title cannot be blank"]
+    photo_form: ["Title cannot be blank"]
   },
   session: { currentUserId: 1 }
 }
