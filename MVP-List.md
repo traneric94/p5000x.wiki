@@ -10,8 +10,8 @@ p5000x, a 500px clone, is an image hosting site allowing users to share photos.
 - Users can see/edit a list of their posted photos
 
 ### 3. Followers (2 Days)
-- Logged-in users can follow photos
-- Users can see a list of their followed photos
+- Logged-in users can follow users
+- Users can see a list of their followed users
 
 ### 4. Dashboard (2 Days)
 - Users have a dashboard of photos (Home Feed)
