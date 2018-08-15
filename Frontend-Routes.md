@@ -8,21 +8,20 @@ The following routes, defined in App, will render components between NavBar and 
 
 - `/`
   - `Splash`
+
 - `/login`
   - `SessionForm`
+
 - `/signup`
   - `SessionForm`
-- `/feed`
+
+- `/yourphotos`
   - `PhotoIndex`
     - `PhotoIndexItem`
+    - `PhotoForm`
+    - `PhotoShow`
+    - `PhotoEdit`
+
 - `/users/:userId`
   - `ProfileComponent`
-  - `PhotoIndex`
-    - `PhotoIndexItem`
-- `/photos/new`
-  - `PhotoForm`
-- `/photos/:photoId`
-  - `PhotoShow`
-- `/photos/:photoId/edit`
-  - `PhotoForm`
   
