@@ -29,17 +29,17 @@
 + `author_id` references `users`
 + index on `author_id`
 
-#### `likes`
+#### `follows`
 
 | Name           | Data Type  | Details                  |
 |:--------------:|:------------:|:----------------------:|
-| `id`             | integer     | not null, primary key   |
-| `user_id`        | integer     | not null, indexed       |
-| `photo_id`       | integer     | not null, indexed       |
-| `created_at`     | datetime    | not null                |
-| `updated_at`     | datetime    | not null                |
+| `id`             | integer     | not null, primary key |
+| `follower_id`    | integer     | not null, indexed     |
+| `followee_id`    | integer     | not null, indexed     |
+| `created_at`     | datetime    | not null              |
+| `updated_at`     | datetime    | not null              |
 
-+ `user_id` references `users`
-+ `photo_id` references `photos`
-+ index on `[:photo_id, user_id], unique: true`
-+ index on `:user_id, unique true`
++ `follower_id` references `users`
++ `followee_id` references `users`
++ index on `[:follower_id, :followee_id], unique: true`
++ index on `:followee_id, unique true`
