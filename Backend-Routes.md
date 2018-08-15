@@ -23,5 +23,5 @@
 
 ### `follows`
 + `POST /api/follows` - like a photo
-+ `DELETE /api/follows` - unlike a photo
++ `DELETE /api/follows/:id` - unlike a photo
 
