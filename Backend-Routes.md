@@ -21,7 +21,7 @@
 + `PATCH /api/photos:id` - edit a photo
 + `DELETE /api/photos/:id` - remove a photo
 
-### `likes`
-+ `POST /api/photos/:photo_id/likes` - like a photo
-+ `DELETE /api/photos/:photo_id/likes` - unlike a photo
+### `follows`
++ `POST /api/follows` - like a photo
++ `DELETE /api/follows` - unlike a photo
 
